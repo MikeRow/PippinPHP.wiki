@@ -6,7 +6,7 @@
 
 **Run**
 <pre>
-composer require mikerow/pippinphp
+composer require mikerow/pippi
 </pre>
 
 <br/>
