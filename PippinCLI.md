@@ -38,7 +38,7 @@ Arguments:
 </pre>
 
 ```php
-$pippincli = new MikeRow\PippinPHP\PippinCLI($path_to_app);
+$pippincli = new MikeRow\Pippi\PippinCLI($path_to_app);
 ```
 
 <br/>
