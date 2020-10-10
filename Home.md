@@ -9,7 +9,7 @@
 composer require mikerow/pippinphp
 </pre>
 
-<br/>
+---
 
 ## Update
 
