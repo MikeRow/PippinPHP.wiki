@@ -2,8 +2,6 @@ Class for interfacing to Pippin wallet CLI
 
 Read detailed CLI documentation at https://github.com/appditto/pippin_nano_wallet#cli-documentation
 
-<br/>
-
 ## Index
 
 [**Configuration**](#configuration)
@@ -22,8 +20,6 @@ Read detailed CLI documentation at https://github.com/appditto/pippin_nano_walle
 
 ---
 
-<br/>
-
 ## Configuration
 
 ```php
@@ -41,7 +37,7 @@ Arguments:
 $pippincli = new MikeRow\PippinPHP\PippinCLI($path_to_app);
 ```
 
-<br/>
+---
 
 ## Usage
 
@@ -61,7 +57,7 @@ if ok    (array) response
 $pippincli->wallet_create(['seed' => 'D1352D4794EFBC666CBFC461AAB7EF4B989A11B5BA9E3C3A4473539155E06612']);
 ```
 
-<br/>
+---
 
 ## Properties
 
@@ -84,7 +80,6 @@ Return:
 ```php
 $pippincli->status
 ```
-
 
 ### error
 > last error
